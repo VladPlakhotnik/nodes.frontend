@@ -1,0 +1,1 @@
+export { DiagramSwitch } from './DiagramSwitch'
